@@ -1,0 +1,7 @@
+{
+  "name": "RoomSure - PG & Hostel Hub",
+  "description": "A premium Airbnb-style platform for PGs and hostels featuring AI-powered property tours, voice-guided bookings, and image generation for room layouts.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
